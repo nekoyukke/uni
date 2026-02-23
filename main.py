@@ -22,7 +22,6 @@ def run_uni(text:str) -> tuple[str, dict[int, int], str]:
             if reg[pc] != 0:
                 pos = now % (len(bincode) - 1)
                 # 無限ループ防止のため最小限の安全策（posが0になると死ぬので補正）
-                if pos == 0: pos = 1
                 continue
         
         # 基本命令の分岐
